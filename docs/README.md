@@ -34,6 +34,7 @@
 ### - Figma (Dizájnterv, Drótvázlat)
 ### - Visual Studio code
 ### - GitHub
+### - Discord
 
 # Használt oldalak:
 ### - [Bootstrap](https://getbootstrap.com/)
