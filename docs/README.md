@@ -35,6 +35,7 @@
 ### - Visual Studio code
 ### - GitHub
 ### - Discord
+### - Capcut
 
 # Használt oldalak:
 ### - [Bootstrap](https://getbootstrap.com/)
