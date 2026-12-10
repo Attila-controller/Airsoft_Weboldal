@@ -2,10 +2,6 @@ body{
     background-color: #f7f7f5;
 }
 
-.footer-resz{
-    color: #C2B280;
-}
-
 .navbar{
     background-color: #293122;
 }
@@ -42,3 +38,8 @@ h1{
 .card-img{
     background-color: #293122;
 }
+
+.footer-resz{
+    color: #C2B280;
+}
+
