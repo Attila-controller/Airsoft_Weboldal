@@ -13,21 +13,6 @@ body{
     margin-left: 40px;
     
 }
-
-.ikon{
-    width: 60px;
-}
-
-h1{
-    font-size: 70px;
-    text-align: center;
-    margin: 20px;
-}
-
-.cim_hr{
-    border-width: 6px;
-}
-
 .card-color{
     background-color: #4B603C;
 }
@@ -41,5 +26,108 @@ h1{
 
 .footer-resz{
     color: #C2B280;
+    font-size: 1vw;
 }
+
+.ikon{
+    width: 60px;
+}
+
+.cim_h1{
+    font-size: 7vh;
+    text-align: center;
+    margin: 20px;
+}
+.loter_h1{
+    font-size: 5vh;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+.cim_hr{
+    border-width: 6px;
+    opacity: 1;
+}
+.loter_szoveg{
+    font-size: 3vh;
+    font-weight: bold;
+    font-style: italic;
+    background-color: #4B603C;
+    color: white;
+    padding: 20px;
+}
+.loter_kep {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 15% center;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hover-underline {
+  font-size: 2rem;
+  color: #ffffff;
+  position: relative;
+  display: inline-block;
+}
+
+.hover-underline::after,
+.hover-underline::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, #4B603C, #C2B280);
+  bottom: -5px;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease-out;
+}
+
+.hover-underline::before {
+  top: -5px;
+  transform-origin: left;
+}
+
+.hover-underline:hover::after,
+.hover-underline:hover::before {
+  transform: scaleX(1);
+}
+
 
