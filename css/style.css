@@ -130,4 +130,13 @@ body{
   transform: scaleX(1);
 }
 
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    border: 2px solid transparent;
+}
 
+.hover-card:hover {
+    transform: translateY(-8px); /* Finoman megemeli a kártyát */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35); /* Árnyékot vet alá */
+    border-color: #293122; /* A lábléc színével megegyező keret */
+}
