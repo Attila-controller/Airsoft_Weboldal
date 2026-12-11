@@ -1,0 +1,45 @@
+body{
+    background-color: #f7f7f5;
+}
+
+.navbar{
+    background-color: #293122;
+}
+
+.nav-link{
+    color: #C2B280;
+    font-size: 30px;
+    margin-right: 40px;
+    margin-left: 40px;
+    
+}
+
+.ikon{
+    width: 60px;
+}
+
+h1{
+    font-size: 70px;
+    text-align: center;
+    margin: 20px;
+}
+
+.cim_hr{
+    border-width: 6px;
+}
+
+.card-color{
+    background-color: #4B603C;
+}
+.card-text{
+    color: #FFFFFF;
+}
+
+.card-img{
+    background-color: #293122;
+}
+
+.footer-resz{
+    color: #C2B280;
+}
+
