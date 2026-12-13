@@ -74,6 +74,30 @@ body{
     font-size: 1.5vw;
     color: #FFFFFF;
 }
+.rolunk_kezdoszoveg{
+    font-weight: bold;
+    font-style: italic;
+    background-color: #4B603C;
+    padding: 20px;
+    color: white;
+    font-size: 3vh;
+}
+.zod{
+    background-color: #4B603C;
+    font-size: 2.2vh;
+    color: white;
+    padding-right: 3rem;
+    padding-left: 3rem;
+    padding: 1rem;
+}
+.idopontfoglalas{
+    border: 2px solid black;
+    padding: 80px;
+}
+.naptar{
+    width: 40px;
+    height: 40px;
+}
 
 
 
