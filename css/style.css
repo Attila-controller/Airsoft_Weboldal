@@ -64,6 +64,12 @@ body{
     display: block;
 }
 
+.gomb_color{
+    background-color: #4B603C;
+    font-size: 1.5vw;
+    border: none;
+}
+
 
 
 
