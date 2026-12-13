@@ -73,7 +73,7 @@ body{
 .gomb_color{
     background-color: #4B603C;
     font-size: 1.5vw;
-    border: none;
+    color: #FFFFFF;
 }
 .rolunk_kezdoszoveg{
     font-weight: bold;
