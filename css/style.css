@@ -1,55 +1,59 @@
-body{
+body {
     background-color: #f7f7f5;
 }
 
-.navbar{
+.navbar {
     background-color: #293122;
 }
 
-.nav-link{
+.nav-link {
     color: #C2B280 !important;
     font-size: 2.3vh !important;
     font-weight: bold;
     margin-right: 20px;
     margin-left: 20px;
-    
+
 }
-.card-color{
+
+.card-color {
     background-color: #4B603C;
 }
-.card-text{
+
+.card-text {
     color: #FFFFFF;
 }
 
-.card-img{
+.card-img {
     background-color: #293122;
 }
 
-.footer-resz{
+.footer-resz {
     color: #C2B280;
     font-size: 1vw;
 }
 
-.ikon{
+.ikon {
     width: 60px;
 }
 
-.cim_h1{
+.cim_h1 {
     font-size: 7vh;
     text-align: center;
     margin: 20px;
 }
-.loter_h1{
+
+.loter_h1 {
     font-size: 5vh;
     font-weight: bolder;
     font-style: italic;
 }
 
-.cim_hr{
+.cim_hr {
     border-width: 0.8vh;
     opacity: 1;
 }
-.loter_szoveg{
+
+.loter_szoveg {
     font-size: 3vh;
     font-weight: bold;
     font-style: italic;
@@ -57,6 +61,7 @@ body{
     color: white;
     padding: 20px;
 }
+
 .loter_kep {
     width: 100%;
     height: 100%;
@@ -64,17 +69,19 @@ body{
     object-position: 15% center;
     display: block;
 }
-.index_kep{
+
+.index_kep {
     width: 50rem;
     height: 25rem;
 }
 
-.gomb_color{
+.gomb_color {
     background-color: #4B603C;
     font-size: 1.5vw;
     color: #FFFFFF;
 }
-.rolunk_kezdoszoveg{
+
+.rolunk_kezdoszoveg {
     font-weight: bold;
     font-style: italic;
     background-color: #4B603C;
@@ -82,7 +89,8 @@ body{
     color: white;
     font-size: 3vh;
 }
-.zod{
+
+.zod {
     background-color: #4B603C;
     font-size: 2.2vh;
     color: white;
@@ -90,29 +98,41 @@ body{
     padding-left: 3rem;
     padding: 1rem;
 }
-.idopontfoglalas{
+
+.idopontfoglalas {
     border: 2px solid black;
     padding: 80px;
 }
-.naptar{
+
+.naptar {
     width: 40px;
     height: 40px;
 }
-.zod-button{
+
+.zod-button {
     background-color: #4B603C;
     color: white;
     font-weight: bold;
 }
-.zod-button:hover{
+
+.zod-button:hover {
     background-color: #ACE1AF;
 }
-.zod-button2{
+
+.zod-button2 {
     font-weight: bold;
 }
-.zod-button2:hover{
+
+.zod-button2:hover {
     background-color: #ACE1AF;
 }
-.zod-button2:active{
+
+.zod-button2:active,
+.zod-button2.kivalasztott,
+.btn.zod-button2.active:hover,
+.btn.zod-button2.kivalasztott:hover,
+.btn.zod-button2.active:focus,
+.btn.zod-button2.kivalasztott:focus {
     background-color: #4B603C;
     color: white;
 }
@@ -153,34 +173,34 @@ body{
 
 
 .hover-underline {
-  font-size: 2rem;
-  color: #ffffff;
-  position: relative;
-  display: inline-block;
+    font-size: 2rem;
+    color: #ffffff;
+    position: relative;
+    display: inline-block;
 }
 
 .hover-underline::after,
 .hover-underline::before {
-  content: '';
-  position: absolute;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(to right, #4B603C, #C2B280);
-  bottom: -5px;
-  left: 0;
-  transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 0.4s ease-out;
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, #4B603C, #C2B280);
+    bottom: -5px;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease-out;
 }
 
 .hover-underline::before {
-  top: -5px;
-  transform-origin: left;
+    top: -5px;
+    transform-origin: left;
 }
 
 .hover-underline:hover::after,
 .hover-underline:hover::before {
-  transform: scaleX(1);
+    transform: scaleX(1);
 }
 
 .hover-card {
@@ -207,33 +227,34 @@ body{
 
 
 .btn-custom {
-  background-color: #4b613c;
-  color: #ffffff;
-  font-style: italic;
-  font-size: 1.15rem;
-  padding: 8px 65px;
-  border-radius: 0;
-  border: none;
-  margin-top: 22px;
-  transition: background-color 0.2s ease;
-  
+    background-color: #4b613c;
+    color: #ffffff;
+    font-style: italic;
+    font-size: 1.15rem;
+    padding: 8px 65px;
+    border-radius: 0;
+    border: none;
+    margin-top: 22px;
+    transition: background-color 0.2s ease;
+
 }
-.btn-custom:link{
+
+.btn-custom:link {
     color: #FFFFFF !important;
     text-decoration: none;
     font-weight: bold;
 }
 
 .btn-custom:hover {
-  background-color: #3a4c2e;
-  color: #C2B280;
+    background-color: #3a4c2e;
+    color: #C2B280;
 }
 
 .card-hr-NA {
-  width: 75%;
-  height: 4px;
-  background-color: #2c3524;
-  margin-top: 8px;
+    width: 75%;
+    height: 4px;
+    background-color: #2c3524;
+    margin-top: 8px;
 }
 
 
@@ -242,7 +263,7 @@ body{
     background-color: transparent;
     margin-left: auto;
     margin-right: auto;
-  flex-shrink: 0;
+    flex-shrink: 0;
     width: 100%;
     max-width: 240px;
     aspect-ratio: 1 / 1;
@@ -376,8 +397,12 @@ body{
     max-height: 180px;
     object-fit: cover;
 }
+
 .hover-card:hover {
-    transform: translateY(-8px); /* Finoman megemeli a kártyát */
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35); /* Árnyékot vet alá */
-    border-color: #293122; /* A lábléc színével megegyező keret */
+    transform: translateY(-8px);
+    /* Finoman megemeli a kártyát */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+    /* Árnyékot vet alá */
+    border-color: #293122;
+    /* A lábléc színével megegyező keret */
 }
