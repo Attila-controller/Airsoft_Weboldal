@@ -1,3 +1,102 @@
+// 1. TERMÉKEK KERESÉSE | WEBÁRUHÁZHOZ
+
+document.addEventListener('DOMContentLoaded', function () {
+    
+    
+    const searchInput = document.getElementById('searchInput');
+    if (searchInput) {
+        searchInput.addEventListener('input', function () {
+            const searchText = this.value.toLowerCase().trim();
+            const productColumns = document.querySelectorAll('.container .col-md-4');
+
+            productColumns.forEach(col => {
+                const card = col.querySelector('.hover-card');
+                if (card) {
+                    const title = card.querySelector('.fw-semibold')?.textContent.toLowerCase() || '';
+                    col.style.display = title.includes(searchText) ? '' : 'none';
+                }
+            });
+        });
+    }
+
+    
+    let cart = [];
+
+    document.querySelectorAll('.hover-card').forEach(card => {
+        card.style.cursor = 'pointer';
+        card.title = 'Kattints a kosárba helyezéshez!';
+
+        card.addEventListener('click', function () {
+            const name = this.querySelector('.fw-semibold')?.textContent.trim();
+            const priceText = this.querySelector('h4')?.textContent.trim();
+            const price = parseInt(priceText.replace(/\D/g, ''), 10);
+
+            if (name && !isNaN(price)) {
+                cart.push({ name, price });
+                updateCartUI();
+            }
+        });
+    });
+
+    function updateCartUI() {
+        const cartCount = document.getElementById('cartCount');
+        const cartItems = document.getElementById('cartItems');
+        const cartTotal = document.getElementById('cartTotal');
+
+        if (!cartCount || !cartItems || !cartTotal) return;
+
+        cartCount.textContent = cart.length;
+        cartItems.innerHTML = '';
+
+        let total = 0;
+
+        if (cart.length === 0) {
+            cartItems.innerHTML = '<li class="list-group-item text-muted">A kosár jelenleg üres.</li>';
+        } else {
+            cart.forEach((item, index) => {
+                total += item.price;
+                const li = document.createElement('li');
+                li.className = 'list-group-item d-flex justify-content-between align-items-center';
+                li.innerHTML = `
+                    <span>${item.name}</span>
+                    <div>
+                        <span class="fw-bold me-3">${item.price.toLocaleString('hu-HU')} HUF</span>
+                        <button class="btn btn-sm btn-outline-danger rounded-0" onclick="removeFromCart(${index})">X</button>
+                    </div>
+                `;
+                cartItems.appendChild(li);
+            });
+        }
+
+        cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
+    }
+
+    
+    window.removeFromCart = function (index) {
+        cart.splice(index, 1);
+        updateCartUI();
+    };
+
+    window.checkout = function () {
+        if (cart.length === 0) {
+            alert('A kosarad üres!');
+            return;
+        }
+        alert('Köszönjük a megrendelést! Összesen: ' + document.getElementById('cartTotal').textContent);
+        cart = [];
+        updateCartUI();
+    };
+
+});
+
+
+
+
+// ||    
+
+
+
+
 function includeHtml(name) {
     fetch(`./${name}.html`)
         .then(response => response.text())
@@ -190,4 +289,134 @@ document.addEventListener("DOMContentLoaded", () => {
     if (clearButton) {
         clearButton.addEventListener("click", resetForm);
     }
+});
+
+
+
+
+// ||
+
+
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    let cart = [];
+    let popupTimer;
+
+    // 1. ÉLŐ KERESÉS
+    const searchInput = document.getElementById('searchInput');
+    if (searchInput) {
+        searchInput.addEventListener('input', function () {
+            const searchText = this.value.toLowerCase().trim();
+            const productColumns = document.querySelectorAll('.container .col-md-4, .container .col-lg-4 .hover-card');
+
+            document.querySelectorAll('.container .col-md-4').forEach(col => {
+                const card = col.querySelector('.hover-card');
+                if (card) {
+                    const title = card.querySelector('.fw-semibold')?.textContent.toLowerCase() || '';
+                    col.style.display = title.includes(searchText) ? '' : 'none';
+                }
+            });
+        });
+    }
+
+    // 2. KATTINTÁS FIGYELÉSE A KÁRTYÁKON (Kosárba rakás + Pop-up)
+    document.addEventListener('click', function (e) {
+        // Ha a kosár ablakon belül kattintottál, ne fusson le a kártya-hozzáadás
+        if (e.target.closest('#cartModal')) return;
+
+        const card = e.target.closest('.hover-card');
+        if (!card) return;
+
+        const name = card.querySelector('.fw-semibold')?.textContent.trim();
+        const priceText = card.querySelector('h4')?.textContent.trim();
+        const price = priceText ? parseInt(priceText.replace(/\D/g, ''), 10) : NaN;
+
+        if (name && !isNaN(price)) {
+            cart.push({ id: Date.now() + Math.random(), name: name, price: price });
+            updateCartUI();
+            showPopup(name);
+        }
+    });
+
+    // 3. POP-UP ÉRTESÍTÉS MEGJELENÍTÉSE
+    function showPopup(productName) {
+        const popup = document.getElementById('customCartPopup');
+        const popupText = document.getElementById('customPopupText');
+
+        if (popup && popupText) {
+            popupText.innerHTML = '<strong>' + productName + '</strong> bekerült a kosárba!';
+            popup.style.display = 'flex';
+
+            clearTimeout(popupTimer);
+            popupTimer = setTimeout(function () {
+                popup.style.display = 'none';
+            }, 2500);
+        }
+    }
+
+    // 4. KOSÁR TARTALMÁNAK FRISSÍTÉSE
+    function updateCartUI() {
+        const cartCount = document.getElementById('cartCount');
+        const cartItems = document.getElementById('cartItems');
+        const cartTotal = document.getElementById('cartTotal');
+
+        if (!cartCount || !cartItems || !cartTotal) return;
+
+        cartCount.textContent = cart.length;
+        cartItems.innerHTML = '';
+
+        let total = 0;
+
+        if (cart.length === 0) {
+            cartItems.innerHTML = '<li class="list-group-item text-muted">A kosár jelenleg üres.</li>';
+        } else {
+            cart.forEach(function (item) {
+                total += item.price;
+
+                const li = document.createElement('li');
+                li.className = 'list-group-item d-flex justify-content-between align-items-center';
+
+                const nameSpan = document.createElement('span');
+                nameSpan.textContent = item.name;
+
+                const rightDiv = document.createElement('div');
+                
+                const priceSpan = document.createElement('span');
+                priceSpan.className = 'fw-bold me-3';
+                priceSpan.textContent = item.price.toLocaleString('hu-HU') + ' HUF';
+
+                const removeBtn = document.createElement('button');
+                removeBtn.type = 'button';
+                removeBtn.className = 'btn btn-sm btn-outline-danger rounded-0';
+                removeBtn.textContent = 'X';
+
+                // Pontosan csak ezt az egy elemet törli ki az egyedi ID alapján
+                removeBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    cart = cart.filter(cartItem => cartItem.id !== item.id);
+                    updateCartUI();
+                });
+
+                rightDiv.appendChild(priceSpan);
+                rightDiv.appendChild(removeBtn);
+                li.appendChild(nameSpan);
+                li.appendChild(rightDiv);
+                cartItems.appendChild(li);
+            });
+        }
+
+        cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
+    }
+
+    // Megrendelés gomb működtetése
+    window.checkout = function () {
+        if (cart.length === 0) {
+            alert('A kosarad üres!');
+            return;
+        }
+        alert('Köszönjük a megrendelést! Összesen: ' + document.getElementById('cartTotal').textContent);
+        cart = [];
+        updateCartUI();
+    };
 });

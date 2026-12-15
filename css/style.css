@@ -139,6 +139,11 @@ body {
     color: white;
 }
 
+.custom-search::placeholder {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
 
 
 
