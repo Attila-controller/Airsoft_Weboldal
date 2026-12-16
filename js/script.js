@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 removeBtn.className = 'btn btn-sm btn-outline-danger rounded-0';
                 removeBtn.textContent = 'X';
 
-                // Pontosan csak ezt az egy elemet törli ki az egyedi ID alapján
+                
                 removeBtn.addEventListener('click', function (e) {
                     e.stopPropagation();
                     cart = cart.filter(cartItem => cartItem.id !== item.id);
@@ -409,7 +409,7 @@ document.addEventListener('DOMContentLoaded', function () {
         cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
     }
 
-    // Megrendelés gomb működtetése
+   
     window.checkout = function () {
         if (cart.length === 0) {
             alert('A kosarad üres!');
