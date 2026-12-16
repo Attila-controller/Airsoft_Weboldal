@@ -421,7 +421,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 });
 
-// ||
+// |Időpontfoglalás gombok|
 
     
     document.addEventListener('click', function (e) {
@@ -453,4 +453,30 @@ document.addEventListener('DOMContentLoaded', function () {
         colorBtn.classList.remove('border-1', 'border-secondary');
         colorBtn.classList.add('border-2', 'border-dark');
     });
+
+
+
+    // |Webshop Countdown|
+    document.addEventListener("DOMContentLoaded", () => {
+    const clockElement = document.getElementById("clock");
+    if (!clockElement) return;
+
+    function updateClock() {
+        const now = new Date();
+        const targetDate = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
+        const diff = Math.max(0, targetDate - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        const format = (num) => String(num).padStart(2, "0");
+
+        clockElement.textContent = `${days} nap, ${format(hours)}:${format(minutes)}:${format(seconds)}`;
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+});
 
