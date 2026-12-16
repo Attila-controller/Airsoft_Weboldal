@@ -420,3 +420,37 @@ document.addEventListener('DOMContentLoaded', function () {
         updateCartUI();
     };
 });
+
+// ||
+
+    
+    document.addEventListener('click', function (e) {
+        const colorBtn = e.target.closest('.color-btn');
+        if (!colorBtn) return;
+
+        
+        e.stopPropagation();
+
+        const card = colorBtn.closest('.hover-card');
+        if (!card) return;
+
+        
+        const img = card.querySelector('.product-img');
+        const title = card.querySelector('.fw-semibold');
+
+        if (img && colorBtn.dataset.img) {
+            img.src = colorBtn.dataset.img;
+        }
+        if (title && colorBtn.dataset.name) {
+            title.textContent = colorBtn.dataset.name;
+        }
+
+        
+        card.querySelectorAll('.color-btn').forEach(btn => {
+            btn.classList.remove('border-2', 'border-dark');
+            btn.classList.add('border-1', 'border-secondary');
+        });
+        colorBtn.classList.remove('border-1', 'border-secondary');
+        colorBtn.classList.add('border-2', 'border-dark');
+    });
+
