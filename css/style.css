@@ -71,8 +71,8 @@ body {
 }
 
 .index_kep {
-    width: 50rem;
-    height: 25rem;
+    width: 100vh;
+    height: 50vh;
 }
 
 .gomb_color {
@@ -142,6 +142,17 @@ body {
 .custom-search::placeholder {
     color: #ffffff !important;
     opacity: 1 !important;
+}
+
+.santa-hat {
+    position: absolute;
+    top: -16px;
+    left: -14px;   
+    width: 38px;
+    height: auto;
+    transform: scaleX(-1);
+    pointer-events: none;
+    z-index: 10;
 }
 
 
