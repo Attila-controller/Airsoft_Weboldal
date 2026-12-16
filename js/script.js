@@ -1,8 +1,8 @@
 // 1. TERMÉKEK KERESÉSE | WEBÁRUHÁZHOZ
 
 document.addEventListener('DOMContentLoaded', function () {
-    
-    
+
+
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    
+
     let cart = [];
 
     document.querySelectorAll('.hover-card').forEach(card => {
@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', function () {
         cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
     }
 
-    
+
     window.removeFromCart = function (index) {
         cart.splice(index, 1);
         updateCartUI();
@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-// ||    
+// |Időpontfoglalás JS|    
 
 
 
@@ -153,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (emailInput) {
         emailInput.addEventListener("input", () => {
-            
+
             emailInput.value = emailInput.value.replace(/\s+/g, "");
         });
     }
@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return "Ez a naptári dátum nem létezik.";
         }
 
-        
+
         const today = new Date();
         today.setHours(0, 0, 0, 0);
 
@@ -294,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-// ||
+// |Webáruház Kosár|
 
 
 
@@ -303,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function () {
     let cart = [];
     let popupTimer;
 
-    
+
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -320,9 +320,9 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    
+
     document.addEventListener('click', function (e) {
-        
+
         if (e.target.closest('#cartModal')) return;
 
         const card = e.target.closest('.hover-card');
@@ -339,7 +339,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    
+
     function showPopup(productName) {
         const popup = document.getElementById('customCartPopup');
         const popupText = document.getElementById('customPopupText');
@@ -355,7 +355,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    
+
     function updateCartUI() {
         const cartCount = document.getElementById('cartCount');
         const cartItems = document.getElementById('cartItems');
@@ -381,7 +381,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 nameSpan.textContent = item.name;
 
                 const rightDiv = document.createElement('div');
-                
+
                 const priceSpan = document.createElement('span');
                 priceSpan.className = 'fw-bold me-3';
                 priceSpan.textContent = item.price.toLocaleString('hu-HU') + ' HUF';
@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 removeBtn.className = 'btn btn-sm btn-outline-danger rounded-0';
                 removeBtn.textContent = 'X';
 
-                
+
                 removeBtn.addEventListener('click', function (e) {
                     e.stopPropagation();
                     cart = cart.filter(cartItem => cartItem.id !== item.id);
@@ -409,7 +409,7 @@ document.addEventListener('DOMContentLoaded', function () {
         cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
     }
 
-   
+
     window.checkout = function () {
         if (cart.length === 0) {
             alert('A kosarad üres!');
