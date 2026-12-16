@@ -153,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (emailInput) {
         emailInput.addEventListener("input", () => {
-            // Szóközök tiltása e-mail címnél
+            
             emailInput.value = emailInput.value.replace(/\s+/g, "");
         });
     }
@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return "Ez a naptári dátum nem létezik.";
         }
 
-        // IDE jön a múltbeli dátum tiltása:
+        
         const today = new Date();
         today.setHours(0, 0, 0, 0);
 
@@ -303,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function () {
     let cart = [];
     let popupTimer;
 
-    // 1. ÉLŐ KERESÉS
+    
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -320,9 +320,9 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // 2. KATTINTÁS FIGYELÉSE A KÁRTYÁKON (Kosárba rakás + Pop-up)
+    
     document.addEventListener('click', function (e) {
-        // Ha a kosár ablakon belül kattintottál, ne fusson le a kártya-hozzáadás
+        
         if (e.target.closest('#cartModal')) return;
 
         const card = e.target.closest('.hover-card');
@@ -339,7 +339,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // 3. POP-UP ÉRTESÍTÉS MEGJELENÍTÉSE
+    
     function showPopup(productName) {
         const popup = document.getElementById('customCartPopup');
         const popupText = document.getElementById('customPopupText');
@@ -355,7 +355,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // 4. KOSÁR TARTALMÁNAK FRISSÍTÉSE
+    
     function updateCartUI() {
         const cartCount = document.getElementById('cartCount');
         const cartItems = document.getElementById('cartItems');
