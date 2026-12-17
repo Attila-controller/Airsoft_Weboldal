@@ -1,4 +1,4 @@
-# Projekt neve : Airsoft Weboldal
+# Projekt neve : Handgun Weboldal
 
 ### Ez a webalkalmazás egy Airsoft kellékeket árusító oldal, ahonnan akár airsoft vállalkozást indítók, akár magánszemélyek vehetnek tőlünk versenyképes áron minőségi termékeket. Budapesten ki lehet próbálni az összes árusított eszközünket a helyi lőterünkön. Az oldalon rendelkezésre áll a termékek széles választéka, az elérhetőségink, online időpont foglalási lehetőség
 
