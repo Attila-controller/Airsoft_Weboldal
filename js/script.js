@@ -1,8 +1,8 @@
 // 1. TERMÉKEK KERESÉSE | WEBÁRUHÁZHOZ
 
 document.addEventListener('DOMContentLoaded', function () {
-    
-    
+
+
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    
+
     let cart = [];
 
     document.querySelectorAll('.hover-card').forEach(card => {
@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', function () {
         cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
     }
 
-    
+
     window.removeFromCart = function (index) {
         cart.splice(index, 1);
         updateCartUI();
@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-// ||    
+// |Időpontfoglalás JS|    
 
 
 
@@ -153,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (emailInput) {
         emailInput.addEventListener("input", () => {
-            // Szóközök tiltása e-mail címnél
+
             emailInput.value = emailInput.value.replace(/\s+/g, "");
         });
     }
@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return "Ez a naptári dátum nem létezik.";
         }
 
-        // IDE jön a múltbeli dátum tiltása:
+
         const today = new Date();
         today.setHours(0, 0, 0, 0);
 
@@ -294,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-// ||
+// |Webáruház Kosár|
 
 
 
@@ -303,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function () {
     let cart = [];
     let popupTimer;
 
-    // 1. ÉLŐ KERESÉS
+
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -320,9 +320,9 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // 2. KATTINTÁS FIGYELÉSE A KÁRTYÁKON (Kosárba rakás + Pop-up)
+
     document.addEventListener('click', function (e) {
-        // Ha a kosár ablakon belül kattintottál, ne fusson le a kártya-hozzáadás
+
         if (e.target.closest('#cartModal')) return;
 
         const card = e.target.closest('.hover-card');
@@ -339,7 +339,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // 3. POP-UP ÉRTESÍTÉS MEGJELENÍTÉSE
+
     function showPopup(productName) {
         const popup = document.getElementById('customCartPopup');
         const popupText = document.getElementById('customPopupText');
@@ -355,7 +355,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // 4. KOSÁR TARTALMÁNAK FRISSÍTÉSE
+
     function updateCartUI() {
         const cartCount = document.getElementById('cartCount');
         const cartItems = document.getElementById('cartItems');
@@ -381,7 +381,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 nameSpan.textContent = item.name;
 
                 const rightDiv = document.createElement('div');
-                
+
                 const priceSpan = document.createElement('span');
                 priceSpan.className = 'fw-bold me-3';
                 priceSpan.textContent = item.price.toLocaleString('hu-HU') + ' HUF';
@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 removeBtn.className = 'btn btn-sm btn-outline-danger rounded-0';
                 removeBtn.textContent = 'X';
 
-                // Pontosan csak ezt az egy elemet törli ki az egyedi ID alapján
+
                 removeBtn.addEventListener('click', function (e) {
                     e.stopPropagation();
                     cart = cart.filter(cartItem => cartItem.id !== item.id);
@@ -409,7 +409,7 @@ document.addEventListener('DOMContentLoaded', function () {
         cartTotal.textContent = total.toLocaleString('hu-HU') + ' HUF';
     }
 
-    // Megrendelés gomb működtetése
+
     window.checkout = function () {
         if (cart.length === 0) {
             alert('A kosarad üres!');
@@ -420,3 +420,63 @@ document.addEventListener('DOMContentLoaded', function () {
         updateCartUI();
     };
 });
+
+// |Időpontfoglalás gombok|
+
+    
+    document.addEventListener('click', function (e) {
+        const colorBtn = e.target.closest('.color-btn');
+        if (!colorBtn) return;
+
+        
+        e.stopPropagation();
+
+        const card = colorBtn.closest('.hover-card');
+        if (!card) return;
+
+        
+        const img = card.querySelector('.product-img');
+        const title = card.querySelector('.fw-semibold');
+
+        if (img && colorBtn.dataset.img) {
+            img.src = colorBtn.dataset.img;
+        }
+        if (title && colorBtn.dataset.name) {
+            title.textContent = colorBtn.dataset.name;
+        }
+
+        
+        card.querySelectorAll('.color-btn').forEach(btn => {
+            btn.classList.remove('border-2', 'border-dark');
+            btn.classList.add('border-1', 'border-secondary');
+        });
+        colorBtn.classList.remove('border-1', 'border-secondary');
+        colorBtn.classList.add('border-2', 'border-dark');
+    });
+
+
+
+    // |Webshop Countdown|
+    document.addEventListener("DOMContentLoaded", () => {
+    const clockElement = document.getElementById("clock");
+    if (!clockElement) return;
+
+    function updateClock() {
+        const now = new Date();
+        const targetDate = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
+        const diff = Math.max(0, targetDate - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        const format = (num) => String(num).padStart(2, "0");
+
+        clockElement.textContent = `${days} nap, ${format(hours)}:${format(minutes)}:${format(seconds)}`;
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+});
+

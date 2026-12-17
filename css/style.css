@@ -71,8 +71,8 @@ body {
 }
 
 .index_kep {
-    width: 50rem;
-    height: 25rem;
+    width: 100vh;
+    height: 50vh;
 }
 
 .gomb_color {
@@ -142,6 +142,17 @@ body {
 .custom-search::placeholder {
     color: #ffffff !important;
     opacity: 1 !important;
+}
+
+.santa-hat {
+    position: absolute;
+    top: -16px;
+    left: -14px;   
+    width: 38px;
+    height: auto;
+    transform: scaleX(-1);
+    pointer-events: none;
+    z-index: 10;
 }
 
 
@@ -214,6 +225,20 @@ body {
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     border: 2px solid transparent;
 }
+@media (max-width: 767.98px) {
+  .card .card-img-top {
+    max-height: 150px;
+    object-fit: contain;
+  }
+
+  .card h4 {
+    font-size: 1rem;
+  }
+
+  .card .card-body {
+    padding: 0.5rem 0.65rem !important;
+  }
+}
 
 
 
@@ -266,19 +291,12 @@ body {
 
 
 .csapat-kep-NA {
-
-    background-color: transparent;
-    margin-left: auto;
-    margin-right: auto;
-    flex-shrink: 0;
-    width: 100%;
-    max-width: 250px;
-    aspect-ratio: 1 / 1;
-    height: 370px;
+    margin: auto;
+    max-width: 40vw;
 }
 
 .csapat-nev-NA {
-    font-size: 1.25rem;
+    font-size: 1.25vw;
     font-weight: 700;
     font-style: italic;
     color: #000000;
@@ -286,18 +304,13 @@ body {
 }
 
 .csapat-leiras-NA {
-    width: 100%;
-    max-width: 240px;
-    margin-left: auto;
-    margin-right: auto;
-    align-items: flex-start;
-    text-align: left;
-    justify-content: flex-start;
+    margin: auto;
     padding: 20px 18px;
+    font-weight: bolder;
     font-style: italic;
-    font-weight: 700;
-    font-size: 1.05rem;
-    line-height: 1.25;
+    font-size: 1.05vw;
+    background-color: #4B603C;
+    color: white;
 }
 
 

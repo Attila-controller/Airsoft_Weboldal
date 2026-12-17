@@ -18,7 +18,7 @@
     </header>
 
     <main>
-        <div class="container">
+        <div class="container py-5 container-fluid">
             <div class="row g-4 mt-5">
 
                 <div class="container mt-5">
@@ -37,6 +37,7 @@
                                     <li><a class="dropdown-item" href="#fegyverek">Fegyverek</a></li>
                                     <li><a class="dropdown-item" href="#ruhazat">Ruházat</a></li>
                                     <li><a class="dropdown-item" href="#felszereles">Felszerelés</a></li>
+                                    <li><a class="dropdown-item" href="#kiegeszitok">Kiegészítők</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -52,13 +53,20 @@
                         <div class="col-md-1">
                             <button type="button" data-bs-toggle="modal" data-bs-target="#cartModal"
                                 class="btn bg-white rounded-2 shadow-sm w-100 h-100 d-flex align-items-center justify-content-center p-2 position-relative">
-                                <svg xmlns="http://w3.org" width="28" height="28" fill="currentColor"
+
+
+                                <img src="img/Miku-las.png" alt="Santa Hat" class="santa-hat">
+
+
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor"
                                     class="bi bi-basket2" viewBox="0 0 16 16">
                                     <path
                                         d="M4 10a1 1 0 0 1 2 0v2a1 1 0 0 1-2 0zm3 0a1 1 0 0 1 2 0v2a1 1 0 0 1-2 0zm3 0a1 1 0 1 1 2 0v2a1 1 0 0 1-2 0z" />
                                     <path
                                         d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15.5a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-.623l-1.844 6.456a.75.75 0 0 1-.722.544H3.69a.75.75 0 0 1-.722-.544L1.123 8H.5a.5.5 0 0 1-.5-.5v-1A.5.5 0 0 1 .5 6h1.717L5.07 1.243a.5.5 0 0 1 .686-.172zM2.163 8l1.714 6h8.246l1.714-6z" />
                                 </svg>
+
+
                                 <span id="cartCount"
                                     class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
                                     0
@@ -104,12 +112,16 @@
                                             </div>
                                             <div class="card-body flex-grow-0 text-white d-flex flex-column justify-content-center px-3 py-2"
                                                 style="background-color: #4b5b38;">
+
+                                                <!-- Felső sor: Ár -->
                                                 <div class="d-flex align-items-baseline gap-2 mb-1">
                                                     <h4 class="fw-bold mb-0">22 500 HUF</h4>
                                                     <span class="text-decoration-line-through text-white-50 small">75
                                                         000
                                                         HUF</span>
                                                 </div>
+
+                                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                                 <div class="d-flex justify-content-between align-items-center">
                                                     <span class="fw-semibold">AK-74</span>
                                                     <span class="small">Raktáron</span>
@@ -132,11 +144,15 @@
                                             <div class="card-body flex-grow-0 text-white d-flex flex-column justify-content-center px-3 py-2"
                                                 style="background-color: #4b5b38;">
                                                 <div class="d-flex align-items-baseline gap-2 mb-1">
+
+                                                    <!-- Felső sor: Ár -->
                                                     <h4 class="fw-bold mb-0">39 000 HUF</h4>
                                                     <span class="text-decoration-line-through text-white-50 small">130
                                                         000
                                                         HUF</span>
                                                 </div>
+
+                                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                                 <div class="d-flex justify-content-between align-items-center">
                                                     <span class="fw-semibold">HK416</span>
                                                     <span class="small">Raktáron</span>
@@ -168,11 +184,15 @@
                                             <div class="card-body flex-grow-0 text-white d-flex flex-column justify-content-center px-3 py-2"
                                                 style="background-color: #4b5b38;">
                                                 <div class="d-flex align-items-baseline gap-2 mb-1">
+
+                                                    <!-- Felső sor: Ár -->
                                                     <h4 class="fw-bold mb-0">7 500 HUF</h4>
                                                     <span class="text-decoration-line-through text-white-50 small">25
                                                         000
                                                         HUF</span>
                                                 </div>
+
+                                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                                 <div class="d-flex justify-content-between align-items-center">
                                                     <span class="fw-semibold">Olive Softshell</span>
                                                     <span class="small">Raktáron</span>
@@ -193,7 +213,11 @@
                                             </div>
                                             <div class="card-body flex-grow-0 text-white d-flex flex-column justify-content-center px-3 py-2"
                                                 style="background-color: #4b5b38;">
+
+                                                <!-- Felső sor: Ár -->
                                                 <h4 class="fw-bold mb-1">22 000 HUF</h4>
+
+                                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                                 <div class="d-flex justify-content-between align-items-center">
                                                     <span class="fw-semibold">Flekctarn Combat Pants</span>
                                                     <span class="small">Raktáron</span>
@@ -213,7 +237,12 @@
                                             </div>
                                             <div class="card-body flex-grow-0 text-white d-flex flex-column justify-content-center px-3 py-2"
                                                 style="background-color: #4b5b38;">
+
+                                                <!-- Felső sor: Ár -->
                                                 <h4 class="fw-bold mb-1">15 000 HUF</h4>
+
+
+                                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                                 <div class="d-flex justify-content-between align-items-center">
                                                     <span class="fw-semibold">Luger</span>
                                                     <span class="small">Raktáron</span>
@@ -240,8 +269,11 @@
                         <span class="visually-hidden">Next</span>
                     </button>
                 </div>
-
-                <div class="container my-4">
+                <!--Carousel alatti termékek-->
+                <h1 class="text-center">A KARÁCSONYI KEDVEZMÉNYEK MÉG EDDIG ELÉRHETŐK:</h1>
+                <div id="clock" class="h1 text-center fw-bold mb-3 p-2 w-25 mx-auto"
+                    style="background-color: red; color: white; font-size: 3vw;">Betöltés...</div>
+                <div class="container my-4 container-fluid">
                     <div class="row g-4">
 
                         <!-- Glock 17 -->
@@ -317,7 +349,7 @@
                 <h1 class="text-start my-4 cim_h1">További kiemelt termékeink</h1>
                 <hr class="cim_hr">
 
-                <div class="container my-5">
+                <div class="container my-5 container-fluid">
                     <div class="row g-4 align-items-stretch">
 
                         <!-- Bal oldali kiemelt kép -->
@@ -335,13 +367,20 @@
                                 <span
                                     class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
                                 <img src="img/M249.jpg" class="card-img-top p-3 object-fit-contain" alt="M249">
+
+
                                 <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
                                     style="background-color: #4b5b38;">
+
                                     <div class="d-flex align-items-baseline gap-2 mb-1">
+
+                                        <!-- Felső sor: Ár -->
                                         <h4 class="fw-bold mb-0">55 500 HUF</h4>
                                         <span class="text-decoration-line-through text-white-50 small">185 000
                                             HUF</span>
                                     </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="fw-semibold">M249</span>
                                         <span class="small">Raktáron</span>
@@ -354,7 +393,11 @@
                                 <img src="img/AUG A3.jpg" class="card-img-top p-3 object-fit-contain" alt="AUG A3">
                                 <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
                                     style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
                                     <h4 class="fw-bold mb-1">110 000 HUF</h4>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="fw-semibold">AUG A3</span>
                                         <span class="small">Raktáron</span>
@@ -367,28 +410,39 @@
                     </div>
                 </div>
 
-                <div class="container my-4">
+                <div class="container my-4 container-fluid">
                     <div class="row g-4">
 
-                        <!-- CZ 75 B -->
+                        <!-- Tactical Goggles -->
                         <div class="col-md-4">
-                            <div class="card h-100 hover-card">
-                                <img src="img/CZ_75_B.png" class="card-img-top p-3" alt="CZ 75 B">
+                            <div class="card h-100 out-of-stock position-relative"
+                                style="opacity: 0.75; cursor: not-allowed;">
+
+
+                                <span
+                                    class="badge bg-secondary position-absolute top-0 end-0 m-2 rounded-0 z-2 fs-6">Elfogyott</span>
+
+
+                                <img src="img/Tactical_Goggles.jpg" class="card-img-top p-3" alt="Tactical Goggles"
+                                    style="filter: grayscale(40%);">
+
+
                                 <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
-                                    style="background-color: #4b5b38;">
+                                    style="background-color: #5c6354;">
 
                                     <!-- Felső sor: Ár -->
-                                    <h4 class="fw-bold mb-1">22 000 HUF</h4>
+                                    <h4 class="fw-bold mb-1 text-white-50">5 000 HUF</h4>
 
                                     <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                     <div class="d-flex justify-content-between align-items-center">
-                                        <span class="fw-semibold">CZ 75 B</span>
-                                        <span class="small">Raktáron</span>
+                                        <span class="fw-semibold">Védőszemüveg</span>
+                                        <span class="small fw-bold text-warning">Nincs raktáron</span>
                                     </div>
 
                                 </div>
                             </div>
                         </div>
+
 
                         <!-- CZ P-09 -->
                         <div class="col-md-4">
@@ -437,64 +491,175 @@
 
                     </div>
 
-                    <div class="container my-4">
+                    <br>
+
+                    <div class="row g-4">
+
+                        <!-- Mellvértek -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card" style="position: relative;">
+
+
+                                <div class="color-selector"
+                                    style="position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; z-index: 10;">
+
+                                    <!-- Fekete (alapértelmezett) -->
+                                    <button type="button"
+                                        class="color-btn rounded-circle border border-2 border-dark shadow-sm"
+                                        style="width: 24px; height: 24px; padding: 0; background-color: #212529;"
+                                        data-img="img/Black_Vest.jpg" data-name="Mellvért (Fekete)"
+                                        title="Fekete"></button>
+
+                                    <!-- Homok -->
+                                    <button type="button"
+                                        class="color-btn rounded-circle border border-1 border-secondary shadow-sm"
+                                        style="width: 24px; height: 24px; padding: 0; background-color: #c2b280;"
+                                        data-img="img/Tan_Vest.jpg" data-name="Mellvért (Homok)" title="Homok"></button>
+
+                                </div>
+
+                                <!-- Termékkép (alapból a fekete) -->
+                                <img src="img/Black_Vest.jpg" class="card-img-top p-3 product-img"
+                                    alt="Fekete Mellvért">
+
+
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+
+                                    <h4 class="fw-bold mb-1">25 000 HUF</h4>
+
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">Mellvért (Fekete)</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AK-103 -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <span
+                                    class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                                <img src="img/AK-103.jpg" class="card-img-top p-3" alt="AK-103">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">39 000 HUF</h4>
+                                        <span class="text-decoration-line-through text-white-50 small">130 000
+                                            HUF</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">AK-103</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BB Golyók -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card">
+                                <img src="img/BB_Tolteny.jpg" class="card-img-top p-3" alt="BB Golyók">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <h4 class="fw-bold mb-1">8 000 HUF</h4>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">BB Lőszercsomag</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FEGYVEREK SZEKCIÓ -->
+
+                    <div id="fegyverek" class="container my-5 pt-3 container-fluid">
+
+
+                        <div class="d-inline-block text-white fw-bold px-4 py-2 mb-4 fs-4"
+                            style="background-color: #4b5b38;">
+                            Fegyverek
+                        </div>
+
+
                         <div class="row g-4">
 
-                            <!-- AK-12 -->
+                            <!-- 1. Kártya: AK-12 -->
                             <div class="col-md-4">
                                 <div class="card h-100 hover-card position-relative">
-                                    <span
-                                        class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
                                     <img src="img/AK-12.jpg" class="card-img-top p-3" alt="AK-12">
-                                    <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
-                                        style="background-color: #4b5b38;">
-                                        <div class="d-flex align-items-baseline gap-2 mb-1">
-                                            <h4 class="fw-bold mb-0">46 500 HUF</h4>
-                                            <span class="text-decoration-line-through text-white-50 small">155 000
-                                                HUF</span>
-                                        </div>
-                                        <div class="d-flex justify-content-between align-items-center">
-                                            <span class="fw-semibold">AK-12</span>
-                                            <span class="small">Raktáron</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- AK-103 -->
-                            <div class="col-md-4">
-                                <div class="card h-100 hover-card position-relative">
-                                    <span
-                                        class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
-                                    <img src="img/AK-103.jpg" class="card-img-top p-3" alt="AK-103">
-                                    <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
-                                        style="background-color: #4b5b38;">
-                                        <div class="d-flex align-items-baseline gap-2 mb-1">
-                                            <h4 class="fw-bold mb-0">39 000 HUF</h4>
-                                            <span class="text-decoration-line-through text-white-50 small">130 000
-                                                HUF</span>
-                                        </div>
-                                        <div class="d-flex justify-content-between align-items-center">
-                                            <span class="fw-semibold">AK-103</span>
-                                            <span class="small">Raktáron</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- M1 Garand -->
-                            <div class="col-md-4">
-                                <div class="card h-100 hover-card">
-                                    <img src="img/M1_Garand.jpg" class="card-img-top p-3" alt="M1 Garand">
                                     <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
                                         style="background-color: #4b5b38;">
 
                                         <!-- Felső sor: Ár -->
-                                        <h4 class="fw-bold mb-1">85 000 HUF</h4>
+                                        <div class="d-flex align-items-baseline gap-2 mb-1">
+                                            <h4 class="fw-bold mb-0">155 000 HUF</h4>
+                                        </div>
 
                                         <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
                                         <div class="d-flex justify-content-between align-items-center">
-                                            <span class="fw-semibold">M1 Garand</span>
+                                            <span class="fw-semibold">AK-12</span>
+                                            <span class="small">Raktáron</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- 2. Kártya: CZ Bren 2 -->
+                            <div class="col-md-4">
+                                <div class="card h-100 hover-card position-relative">
+                                    <img src="img/CZ_Bren_2.jpg" class="card-img-top p-3" alt="CZ Bren 2">
+                                    <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                        style="background-color: #4b5b38;">
+
+                                        <!-- Felső sor: Ár -->
+                                        <div class="d-flex align-items-baseline gap-2 mb-1">
+                                            <h4 class="fw-bold mb-0">120 000 HUF</h4>
+                                        </div>
+
+                                        <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="fw-semibold">CZ Bren 2</span>
+                                            <span class="small">Raktáron</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. Kártya: Remington 870 -->
+                            <div class="col-md-4">
+                                <div class="card h-100 hover-card position-relative">
+                                    <span
+                                        class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                                    <img src="img/Remington_870.jpg" class="card-img-top p-3" alt="Remington 870">
+                                    <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                        style="background-color: #4b5b38;">
+
+                                        <!-- Felső sor: Ár -->
+                                        <div class="d-flex align-items-baseline gap-2 mb-1">
+                                            <h4 class="fw-bold mb-0">18 000 HUF</h4>
+                                            <span class="text-decoration-line-through text-white-50 small">60 000
+                                                HUF</span>
+                                        </div>
+
+                                        <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="fw-semibold">Remington 870</span>
                                             <span class="small">Raktáron</span>
                                         </div>
 
@@ -503,53 +668,597 @@
                             </div>
 
                         </div>
+                    </div>
 
+                    <div class="row g-4">
 
+                        <!-- 4. Kártya: M1 Garand -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <img src="img/M1_Garand.jpg" class="card-img-top p-3" alt="M1 Garand">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
 
-                        <!-- RUHÁZAT SZEKCIÓ -->
-                        <div id="ruhazat" class="container my-5 pt-3">
-
-
-                            <div class="d-inline-block text-white fw-bold px-4 py-2 mb-4 fs-4"
-                                style="background-color: #4b5b38;">
-                                Ruházat
-                            </div>
-
-
-                            <div class="row g-4">
-
-                                <!-- 1. Kártya: Olive Softshell (-70% akciós) -->
-                                <div class="col-md-4">
-                                    <div class="card h-100 hover-card position-relative">
-                                        <span
-                                            class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
-                                        <img src="img/Olive_Softshell.jpg" class="card-img-top p-3"
-                                            alt="Olive Softshell">
-                                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
-                                            style="background-color: #4b5b38;">
-
-                                            <!-- Felső sor: Ár -->
-                                            <div class="d-flex align-items-baseline gap-2 mb-1">
-                                                <h4 class="fw-bold mb-0">7 500 HUF</h4>
-                                                <span class="text-decoration-line-through text-white-50 small">25 000
-                                                    HUF</span>
-                                            </div>
-
-                                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
-                                            <div class="d-flex justify-content-between align-items-center">
-                                                <span class="fw-semibold">Olive Softshell</span>
-                                                <span class="small">Raktáron</span>
-                                            </div>
-
-                                        </div>
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">50 000 HUF</h4>
                                     </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">M1 Garand</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
                                 </div>
-
-
-
                             </div>
                         </div>
 
+                        <!-- 5. Kártya: M4A1  -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <span
+                                    class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                                <img src="img/M4A1.jpg" class="card-img-top p-3" alt="M4A1">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">6 000 HUF</h4>
+                                        <span class="text-decoration-line-through text-white-50 small">20 000
+                                            HUF</span>
+                                    </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">M4A1</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6. Kártya: M40  -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <img src="img/M40.jpg" class="card-img-top p-3" alt="M40">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">40 000 HUF</h4>
+                                    </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">M40</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RUHÁZAT SZEKCIÓ -->
+                <div id="ruhazat" class="container my-5 pt-3">
+
+
+                    <div class="d-inline-block text-white fw-bold px-4 py-2 mb-4 fs-4"
+                        style="background-color: #4b5b38;">
+                        Ruházat
+                    </div>
+
+
+                    <div class="row g-4">
+
+                        <!-- 1. Kártya: Black Softshell (-70% akciós) -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <span
+                                    class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                                <img src="img/Black_Softshell.jpg" class="card-img-top p-3" alt="Black Softshell">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">7 500 HUF</h4>
+                                        <span class="text-decoration-line-through text-white-50 small">25 000
+                                            HUF</span>
+                                    </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">Black Softshell</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Kártya: Flecktarn Combat Shirt (-70% akciós) -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <img src="img/Flecktarn_Combat_Shirt.jpg" class="card-img-top p-3" alt="Flecktarn Combat Shirt">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">22 000 HUF</h4>
+                                    </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">Flecktarn Combat Shirt</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Kártya: Multicam Softshell (-70% akciós) -->
+                        <div class="col-md-4">
+                            <div class="card h-100 hover-card position-relative">
+                                <span
+                                    class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                                <img src="img/Multicam_Softshell.jpg" class="card-img-top p-3" alt="Multicam Softshell">
+                                <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                    style="background-color: #4b5b38;">
+
+                                    <!-- Felső sor: Ár -->
+                                    <div class="d-flex align-items-baseline gap-2 mb-1">
+                                        <h4 class="fw-bold mb-0">7 500 HUF</h4>
+                                        <span class="text-decoration-line-through text-white-50 small">25 000
+                                            HUF</span>
+                                    </div>
+
+                                    <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-semibold">Multicam Softshell</span>
+                                        <span class="small">Raktáron</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- 4. Kártya: Multicam Combat Shirt -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card position-relative">
+                            <img src="img/Multicam_Combat_Shirt.jpg" class="card-img-top p-3" alt="Multicam Combat Shirt">
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+                                <!-- Felső sor: Ár -->
+                                <div class="d-flex align-items-baseline gap-2 mb-1">
+                                    <h4 class="fw-bold mb-0">30 000 HUF</h4>
+                                </div>
+
+                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">Multicam Combat Shirt</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Kártya: A-TACS Combat Shirt -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card position-relative">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                            <img src="img/A-TACS_Combat_Shirt.jpg" class="card-img-top p-3" alt="A-TACS Combat Shirt">
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+                                <!-- Felső sor: Ár -->
+                                <div class="d-flex align-items-baseline gap-2 mb-1">
+                                    <h4 class="fw-bold mb-0">9 000 HUF</h4>
+                                    <span class="text-decoration-line-through text-white-50 small">30 000
+                                        HUF</span>
+                                </div>
+
+                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">A-TACS Combat Shirt</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Kártya: A-TACS Combat Pants -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card position-relative">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-70%</span>
+                            <img src="img/A-TACS_Combat_Pants.jpg" class="card-img-top p-3" alt="A-TACS Combat Pants">
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+                                <!-- Felső sor: Ár -->
+                                <div class="d-flex align-items-baseline gap-2 mb-1">
+                                    <h4 class="fw-bold mb-0">9 000 HUF</h4>
+                                    <span class="text-decoration-line-through text-white-50 small">30 000
+                                        HUF</span>
+                                </div>
+
+                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">A-TACS Combat Pants</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FELSZERELÉS SZEKCIÓ -->
+
+            <div id="felszereles" class="container my-5 pt-3 container-fluid">
+
+
+                <div class="d-inline-block text-white fw-bold px-4 py-2 mb-4 fs-4" style="background-color: #4b5b38;">
+                    Felszerelés
+                </div>
+
+
+                <div class="row g-4">
+
+                    <!-- Homok, fekete válltáska -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card" style="position: relative;">
+                            <div class="color-selector"
+                                style="position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; z-index: 10;">
+
+                                <!-- Fekete (alapértelmezett) -->
+                                <button type="button"
+                                    class="color-btn rounded-circle border border-2 border-dark shadow-sm"
+                                    style="width: 24px; height: 24px; padding: 0; background-color: #212529;"
+                                    data-img="img/Black_Backpack.jpg" data-name="Válltáska (Fekete)"
+                                    title="Fekete"></button>
+
+                                <!-- Homok -->
+                                <button type="button"
+                                    class="color-btn rounded-circle border border-1 border-secondary shadow-sm"
+                                    style="width: 24px; height: 24px; padding: 0; background-color: #c2b280;"
+                                    data-img="img/Tan_Backpack.jpg" data-name="Válltáska (Homok)"
+                                    title="Homok"></button>
+
+                            </div>
+
+                            <!-- Termékkép (alapból a fekete) -->
+                            <img src="img/Black_Backpack.jpg" class="card-img-top p-3 product-img"
+                                alt="Fekete Válltáska">
+
+
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+
+                                <h4 class="fw-bold mb-1">17 000 HUF</h4>
+
+
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">Válltáska (Fekete)</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Multicam Sisak -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card position-relative">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-33%</span>
+                            <img src="img/Multicam_Helmet_3.jpg" class="card-img-top p-3" alt="Multicam Sisak">
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+                                <!-- Felső sor: Ár -->
+                                <div class="d-flex align-items-baseline gap-2 mb-1">
+                                    <h4 class="fw-bold mb-0">17 500 HUF</h4>
+                                    <span class="text-decoration-line-through text-white-50 small">23 400
+                                        HUF</span>
+                                </div>
+
+                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">Multicam Sisak</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Multicam Mellvért -->
+                    <div class="col-md-4">
+                        <div class="card h-100 hover-card position-relative">
+                            <img src="img/Mutlicam_Vest_2.jpg" class="card-img-top p-3" alt="Multicam Mellvért">
+                            <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                                style="background-color: #4b5b38;">
+
+                                <!-- Felső sor: Ár -->
+                                <div class="d-flex align-items-baseline gap-2 mb-1">
+                                    <h4 class="fw-bold mb-0">23 500 HUF</h4>
+                                </div>
+
+                                <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">Multicam Mellvért</span>
+                                    <span class="small">Raktáron</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!-- IFAK -->
+            <div class="row g-4">
+
+                <!-- IFAK -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/IFAK.jpg" class="card-img-top p-3" alt="IFAK">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">15 500 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">IFAK-Elsősegély készlet</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Olive Headset 1 -->
+                <!-- Oliva, Homok headset -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card" style="position: relative;">
+                        <div class="color-selector"
+                            style="position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; z-index: 10;">
+
+                            <!-- Olive (alapértelmezett) -->
+                            <button type="button" class="color-btn rounded-circle border border-2 border-dark shadow-sm"
+                                style="width: 24px; height: 24px; padding: 0; background-color: #4b5b38;"
+                                data-img="img/Olive_Headset_2.jpg" data-name="Headset (Olive)"
+                                title="Olive"></button>
+
+                            <!-- Homok -->
+                            <button type="button"
+                                class="color-btn rounded-circle border border-1 border-secondary shadow-sm"
+                                style="width: 24px; height: 24px; padding: 0; background-color: #c2b280;"
+                                data-img="img/Tan_Headset.jpg" data-name="Headset (Homok)" title="Homok"></button>
+
+                        </div>
+
+                        <!-- Termékkép (alapból az Olive) -->
+                        <img src="img/Olive_Headset_2.jpg" class="card-img-top p-3 product-img" alt="Oliva Headset">
+
+
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+
+                            <h4 class="fw-bold mb-1">13 100 HUF</h4>
+
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Headset (Oliva)</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Radio pouch -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-40%</span>
+                        <img src="img/Radio_Pouch.jpg" class="card-img-top p-3" alt="Radio Taktikai táska">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">6 600 HUF</h4>
+                                <span class="text-decoration-line-through text-white-50 small">11 000
+                                    HUF</span>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Taktikai Rádió Táska</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- KIEGÉSZÍTŐK SZEKCIÓ -->
+
+        <div id="kiegeszitok" class="container my-5 pt-3 container-fluid">
+
+
+            <div class="d-inline-block text-white fw-bold px-4 py-2 mb-4 fs-4" style="background-color: #4b5b38;">
+                Kiegészítők
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- 6X Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/6X_Optic.jpg" class="card-img-top p-3" alt="6X Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">10 250 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun 6X Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- 8X Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/8X_Optic.jpg" class="card-img-top p-3" alt="8X Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">11 500 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun 8X Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- PSO Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2 rounded-0 fs-6">-50%</span>
+                        <img src="img/PSO_Optic.jpg" class="card-img-top p-3" alt="PSO Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">6 500 HUF</h4>
+                                <span class="text-decoration-line-through text-white-50 small">13 000
+                                    HUF</span>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun PSO Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <br>
+
+            <div class="row g-4">
+
+                <!-- PK-A Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/PK-A_Optic.jpg" class="card-img-top p-3" alt="PK-A Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">14 500 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun PK-A Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- ACOG Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/ACOG.jpg" class="card-img-top p-3" alt="ACOG Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">13 200 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun ACOG Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Aimpoint Optic -->
+                <div class="col-md-4">
+                    <div class="card h-100 hover-card position-relative">
+                        <img src="img/Aimpoint.jpg" class="card-img-top p-3" alt="Aimpoint Optic">
+                        <div class="card-body text-white d-flex flex-column justify-content-center px-3 py-2"
+                            style="background-color: #4b5b38;">
+
+                            <!-- Felső sor: Ár -->
+                            <div class="d-flex align-items-baseline gap-2 mb-1">
+                                <h4 class="fw-bold mb-0">11 700 HUF</h4>
+                            </div>
+
+                            <!-- Alsó sor: Terméknév balra, Raktárinformáció jobbra -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-semibold">Handgun Aimpoint Optic</span>
+                                <span class="small">Raktáron</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <br>
 
     </main>
 
@@ -608,6 +1317,8 @@
             <script>includeHtml("footer")</script>
         </div>
     </footer>
+
+
 
     <script src="https://jsdelivr.net"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
